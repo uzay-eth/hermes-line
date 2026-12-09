@@ -1,0 +1,10 @@
+{
+  "test": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=plugin python3 -B -m unittest discover -s tests/l2 && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s tests/l4 -t .",
+  "merge": "squash",
+  "risk": {
+    "high": [
+      "tools/trial/**",
+      "tools/owner/**"
+    ]
+  }
+}
